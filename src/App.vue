@@ -112,13 +112,8 @@ const btn =
           class="grid items-center gap-12 pt-8 pb-14 md:grid-cols-[1.15fr_.85fr] md:pt-14 md:pb-20"
         >
           <div>
-            <!-- <h1
-              class="shine font-display text-[clamp(2.6rem,7.5vw,4.8rem)] leading-none font-extrabold tracking-tighter"
-            >
-              {{ profile.name }}
-            </h1> -->
             <h1
-              class="font-display text-[clamp(2.6rem,7.5vw,4.8rem)] leading-none font-extrabold tracking-tighter"
+              class="font-display text-[clamp(2rem,5.5vw,3.6rem)] md:text-[clamp(3rem,5vw,4.4rem)] lg:text-[clamp(2.6rem,5vw,4.4rem)] leading-none font-extrabold tracking-tighter"
               :aria-label="profile.name"
             >
               <span

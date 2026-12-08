@@ -1,0 +1,11 @@
+# Publishes the site to GitLab Pages on every push to the default branch
+pages:
+  image: node:22
+  script:
+    - npm install
+    - npm run build
+    - mv dist public
+  artifacts:
+    paths: [public]
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
